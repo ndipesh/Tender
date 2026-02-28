@@ -1,0 +1,21 @@
+info:
+  name: Pet logs
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://localhost:9812/pets/1/habits/1/logs
+  body:
+    type: json
+    data: |-
+      {
+        "note": "Completed run"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
